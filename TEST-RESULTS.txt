@@ -1,0 +1,12 @@
+PASS: password hash verification
+PASS: incorrect password rejected
+PASS: random salt
+PASS: matching with unknown location
+PASS: token matching
+PASS: punctuation-only values
+PASS: valid unknown-location report
+PASS: invalid exact location rejected
+PASS: image storage and readback
+PASS: Swing login screen launches
+
+Live MySQL / Maven JUnit tests: NOT RUN (tools and network unavailable).
