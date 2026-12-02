@@ -1,7 +1,3 @@
-target/
-out/
+node_modules/
 .env
-*.class
-findit-data/
-.idea/
-.vscode/
+__pycache__/
