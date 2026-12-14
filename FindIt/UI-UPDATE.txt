@@ -1,0 +1,7 @@
+FindIt V1 - moderate UI revision
+Only Theme.java, FindItFrame.java and ReportForm.java changed.
+Dashboard: simple top navigation, filtered-result counts, original search and table.
+Reporting: grouped fields and optional selected-image preview; scroll for photo controls.
+Admin: selection preview and original review actions. Matching and claims retain tables.
+No added dependencies or database/schema changes. Existing configuration still applies.
+Verification: Java 21 compilation and six Swing screen construction checks with sample data passed. Maven and live MySQL integration were not tested in this environment. Original TEST-RESULTS.txt refers to the original release.

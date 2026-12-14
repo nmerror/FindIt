@@ -1,0 +1,7 @@
+target/
+out/
+.env
+*.class
+findit-data/
+.idea/
+.vscode/
